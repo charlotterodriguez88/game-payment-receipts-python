@@ -1,0 +1,19 @@
+# game-payment-receipts-python
+
+> A typed Python worker that gates game receipts on moderation before PDF delivery.
+
+## What this repository proves
+
+User outcome: Issue a retained payment receipt only after an asset passes moderation.
+Use case: game payment receipts
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `base_url`
+
+Infrai capabilities used: pdf.generate, email.send
+Runnable entry points: see README.md
+Verification sources: `tests/test_receipt_sender.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
